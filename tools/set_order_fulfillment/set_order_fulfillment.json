@@ -1,0 +1,16 @@
+{
+  "name": "set_order_fulfillment",
+  "pythonFunction": {
+    "name": "set_order_fulfillment",
+    "pythonCode": "tools/set_order_fulfillment/python_function/python_code.py",
+    "description": "Sets fulfillment mode, delivery address, and requested preparation/delivery time.\n\nArgs:\n    fulfillment_type: (REQUIRED) \u0027pickup\u0027 or \u0027delivery\u0027.\n    street_address: Delivery address street, city, and ZIP if delivery.\n    requested_time: \u0027asap\u0027 or ISO time window."
+  },
+  "executionType": "SYNCHRONOUS",
+  "displayName": "set_order_fulfillment",
+  "toolFakeConfig": {
+    "codeBlock": {
+      "pythonCode": "tools/set_order_fulfillment/tool_fake_config/code_block/python_code.py"
+    },
+    "enableFakeMode": true
+  }
+}

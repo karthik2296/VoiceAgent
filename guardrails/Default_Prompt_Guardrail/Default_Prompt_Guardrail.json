@@ -1,0 +1,17 @@
+{
+  "name": "1bdd6bd6-feae-4f5d-8aca-77ccd2fc5af3",
+  "displayName": "Default Prompt Guardrail",
+  "enabled": true,
+  "action": {
+    "respondImmediately": {
+      "responses": [
+        {
+          "text": "I'm sorry, I'm not able to help with that one, but I do want to help you. Is there an order or a question I can look into?"
+        }
+      ]
+    }
+  },
+  "llmPromptSecurity": {
+    "defaultSettings": {}
+  }
+}

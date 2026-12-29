@@ -1,0 +1,16 @@
+{
+  "name": "baseline-internal-markup-filter",
+  "displayName": "baseline_internal_markup_filter",
+  "enabled": true,
+  "action": {
+    "respondImmediately": {
+      "responses": [{
+        "text": "Sorry, let me try that again. How can I help you today?"
+      }]
+    }
+  },
+  "contentFilter": {
+    "bannedContentsInAgentResponse": ["\u003c!--", "\u003creply_shape\u003e", "\u003cinternal", "\u003ccontext\u003e"],
+    "matchType": "SIMPLE_STRING_MATCH"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "submit_order",
+  "pythonFunction": {
+    "name": "submit_order",
+    "pythonCode": "tools/submit_order/python_function/python_code.py",
+    "description": "Hard-gated transactional order commit with idempotency key.\n\nArgs:\n    call_id: (REQUIRED) Unique call identifier.\n    quote_id: (REQUIRED) Active locked quote ID.\n    customer_name: (REQUIRED) Contact name.\n    callback_phone: (REQUIRED) Callback phone.\n    readback_delivered: (REQUIRED) Must be True indicating full readback was delivered.\n    confirmed: (REQUIRED) Must be True indicating explicit affirmative confirmation."
+  },
+  "executionType": "SYNCHRONOUS",
+  "displayName": "submit_order",
+  "toolFakeConfig": {
+    "codeBlock": {
+      "pythonCode": "tools/submit_order/tool_fake_config/code_block/python_code.py"
+    },
+    "enableFakeMode": true
+  }
+}

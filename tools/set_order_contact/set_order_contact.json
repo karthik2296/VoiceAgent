@@ -1,0 +1,16 @@
+{
+  "name": "set_order_contact",
+  "pythonFunction": {
+    "name": "set_order_contact",
+    "pythonCode": "tools/set_order_contact/python_function/python_code.py",
+    "description": "Sets customer contact name and callback phone number.\n\nArgs:\n    customer_name: (REQUIRED) Customer\u0027s first and last name.\n    callback_phone: (REQUIRED) Customer\u0027s callback phone number."
+  },
+  "executionType": "SYNCHRONOUS",
+  "displayName": "set_order_contact",
+  "toolFakeConfig": {
+    "codeBlock": {
+      "pythonCode": "tools/set_order_contact/tool_fake_config/code_block/python_code.py"
+    },
+    "enableFakeMode": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "search_faq_kb",
+  "pythonFunction": {
+    "name": "search_faq_kb",
+    "pythonCode": "tools/search_faq_kb/python_function/python_code.py",
+    "description": "Searches the knowledge base for policies, hours, menu details, and allergens.\n\nArgs:\n    query: (REQUIRED) The search question or topic.\n    topic_filter: Optional category filter (e.g. \u0027allergens\u0027, \u0027hours\u0027, \u0027returns_policy\u0027).\n    top_k: Number of results to return."
+  },
+  "executionType": "SYNCHRONOUS",
+  "displayName": "search_faq_kb",
+  "toolFakeConfig": {
+    "codeBlock": {
+      "pythonCode": "tools/search_faq_kb/tool_fake_config/code_block/python_code.py"
+    },
+    "enableFakeMode": true
+  }
+}
