@@ -4,14 +4,13 @@
   "enabled": true,
   "action": {
     "respondImmediately": {
-      "responses": [
-        {
-          "text": "I'm sorry, I'm not able to help with that one, but I do want to help you. Is there an order or a question I can look into?"
-        }
-      ]
+      "responses": [{
+        "text": "Sorry, I cannot process that request. How else can I assist you today?"
+      }]
     }
   },
   "llmPromptSecurity": {
-    "defaultSettings": {}
+    "defaultSettings": {
+    }
   }
 }

@@ -7,57 +7,39 @@
       "retentionWindow": "31536000s"
     }
   },
-  "guardrails": [
-    "Default Safety Guardrail",
-    "Default Prompt Guardrail",
-    "baseline_internal_markup_filter"
-  ],
+  "guardrails": ["Default Safety Guardrail", "Default Prompt Guardrail", "baseline_internal_markup_filter"],
   "metadata": {
     "last_synced_contract_version_id": "00000002"
   },
   "modelSettings": {
     "model": "gemini-composite-v2"
   },
-  "variableDeclarations": [
-    {
-      "name": "call_id",
-      "description": "Unique inbound call / telephony session identifier.",
-      "schema": {
-        "type": "STRING"
-      }
-    },
-    {
-      "name": "caller_ani",
-      "description": "Inbound caller Automatic Number Identification (ANI) phone number.",
-      "schema": {
-        "type": "STRING"
-      }
-    },
-    {
-      "name": "channel",
-      "description": "Ingress channel modality ('voice' or 'text_sim').",
-      "schema": {
-        "type": "STRING"
-      }
-    },
-    {
-      "name": "mock_context",
-      "description": "Shared mock domain entities for catalog and order info.",
-      "schema": {
-        "type": "OBJECT"
-      }
+  "variableDeclarations": [{
+    "name": "call_id",
+    "description": "Unique inbound call / telephony session identifier.",
+    "schema": {
+      "type": "STRING"
     }
-  ],
+  }, {
+    "name": "caller_ani",
+    "description": "Inbound caller Automatic Number Identification (ANI) phone number.",
+    "schema": {
+      "type": "STRING"
+    }
+  }, {
+    "name": "channel",
+    "description": "Ingress channel modality (\u0027voice\u0027 or \u0027text_sim\u0027).",
+    "schema": {
+      "type": "STRING"
+    }
+  }, {
+    "name": "mock_context",
+    "description": "Shared mock domain entities for catalog and order info.",
+    "schema": {
+      "type": "OBJECT"
+    }
+  }],
   "timeZoneSettings": {
     "timeZone": "America/Los_Angeles"
-  },
-  "languageSettings": {
-    "defaultLanguageCode": "en-US",
-    "supportedLanguageCodes": [
-      "hi-IN",
-      "ta-IN",
-      "te-IN",
-      "ml-IN"
-    ]
   }
 }
