@@ -1,0 +1,17 @@
+{
+  "name": "ddd60e19-2637-426a-a1a0-658d42268927",
+  "displayName": "Order_Specialist",
+  "description": "Internal agent that builds, quotes, and submits orders for the root agent. Never speaks to the caller.",
+  "modelSettings": {
+    "model": "gemini-3.5-flash"
+  },
+  "instruction": "agents/Order_Specialist/instruction.txt",
+  "tools": [
+    "calculate_order_quote",
+    "search_catalog_items",
+    "set_order_contact",
+    "set_order_fulfillment",
+    "submit_order",
+    "upsert_order_item"
+  ]
+}

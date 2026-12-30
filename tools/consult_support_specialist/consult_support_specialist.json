@@ -1,0 +1,10 @@
+{
+  "name": "consult_support_specialist",
+  "agentTool": {
+    "name": "consult_support_specialist",
+    "description": "Consult the internal support specialist about menu, allergens, hours, delivery, policies, or the status of an existing order. Send the request in English with all relevant details. It replies to you, not to the caller.",
+    "agent": "Support_Specialist"
+  },
+  "executionType": "SYNCHRONOUS",
+  "displayName": "consult_support_specialist"
+}

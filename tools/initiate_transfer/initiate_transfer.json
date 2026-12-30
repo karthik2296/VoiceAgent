@@ -1,0 +1,16 @@
+{
+  "name": "initiate_transfer",
+  "pythonFunction": {
+    "name": "initiate_transfer",
+    "pythonCode": "tools/initiate_transfer/python_function/python_code.py",
+    "description": "Dispatches call escalation to specialized human queues via SIP referral.\n\nArgs:\n    call_id: (REQUIRED) Inbound call session ID.\n    transfer_reason: (REQUIRED) Standardized transfer reason enum (e.g. \u0027user_requested_human\u0027, \u0027out_of_scope_request\u0027, \u0027safety_or_abuse\u0027, \u0027high_value_or_anomaly\u0027, \u0027backend_unavailable\u0027).\n    target_queue: Destination SIP queue URI (e.g. \u0027sip:general-inbound@brand.com\u0027, \u0027sip:order-approval@brand.com\u0027, \u0027sip:supervisor-safety@brand.com\u0027, \u0027sip:secure-payment@brand.com\u0027).\n    summary_bullets: Summary of conversation and context for the receiving agent."
+  },
+  "executionType": "SYNCHRONOUS",
+  "displayName": "initiate_transfer",
+  "toolFakeConfig": {
+    "codeBlock": {
+      "pythonCode": "tools/initiate_transfer/tool_fake_config/code_block/python_code.py"
+    },
+    "enableFakeMode": true
+  }
+}

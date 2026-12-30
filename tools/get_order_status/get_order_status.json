@@ -1,0 +1,16 @@
+{
+  "name": "get_order_status",
+  "pythonFunction": {
+    "name": "get_order_status",
+    "pythonCode": "tools/get_order_status/python_function/python_code.py",
+    "description": "Queries current status and preparation ETA for an order with secondary authentication.\n\nArgs:\n    order_id: (REQUIRED) Customer order confirmation ID (e.g. \u0027ORD_4902\u0027).\n    verify_phone_last4: (REQUIRED) Last 4 digits of customer callback phone or delivery ZIP."
+  },
+  "executionType": "SYNCHRONOUS",
+  "displayName": "get_order_status",
+  "toolFakeConfig": {
+    "codeBlock": {
+      "pythonCode": "tools/get_order_status/tool_fake_config/code_block/python_code.py"
+    },
+    "enableFakeMode": true
+  }
+}

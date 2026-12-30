@@ -1,0 +1,16 @@
+{
+  "name": "upsert_order_item",
+  "pythonFunction": {
+    "name": "upsert_order_item",
+    "pythonCode": "tools/upsert_order_item/python_function/python_code.py",
+    "description": "Adds or updates an item in the customer\u0027s draft cart.\n\nArgs:\n    sku: (REQUIRED) Item SKU identifier.\n    name: (REQUIRED) Item name.\n    qty: (REQUIRED) Item quantity (between 1 and 25).\n    modifiers: Comma-separated customization modifiers (e.g. \u0027no pickles, extra cheese\u0027).\n    notes: Special preparation instructions."
+  },
+  "executionType": "SYNCHRONOUS",
+  "displayName": "upsert_order_item",
+  "toolFakeConfig": {
+    "codeBlock": {
+      "pythonCode": "tools/upsert_order_item/tool_fake_config/code_block/python_code.py"
+    },
+    "enableFakeMode": true
+  }
+}
